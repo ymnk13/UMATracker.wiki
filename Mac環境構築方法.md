@@ -24,7 +24,7 @@ Check WITH_CUDA, WITH_OPENCL, WITH_OPENCLAMDBLAS and WITH_OPENCLAMDFFT options *
 Check WITH_TBB option **ON**.
 
 Set Python options as follow.
-![](https://c2.staticflickr.com/2/1612/23377186013_ef99a66d2a_b.jpg)
+![](https://c2.staticflickr.com/2/1514/23895962902_b7868e08af_b.jpg)
 
 Press the configure button some times, the output about Python should be as follow.
 ![](https://c2.staticflickr.com/6/5692/23921435441_cce001a4c9_b.jpg)
