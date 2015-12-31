@@ -7,9 +7,9 @@ brew install llvm
 # パスはバージョンに応じて適時書き換えて下さい(.bash_profileに追記すること)
 export LLVM_CONFIG=/usr/local/Cellar/llvm/3.5.1/bin/llvm-config
 
-pip install llvmlite
-pip install numpy enum34 funcsigs scipy sklearn pandas
-pip install numba
+pip3 install llvmlite
+pip3 install numpy enum34 funcsigs scipy sklearn pandas
+pip3 install numba
 ```
 #OpenCV
 ```sh
