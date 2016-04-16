@@ -55,3 +55,8 @@ make
 sudo make install
 python3 setup.py install
 ```
+
+#Shapely
+```sh
+brew install geos
+pip3 install shapely
