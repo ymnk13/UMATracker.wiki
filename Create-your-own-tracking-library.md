@@ -17,6 +17,8 @@ UMATracker recognizes the class `Widget` as the tracking lib.
 
 Create the `Widget` class which inherits the UI base widget class created above.
 
+You can use `numpy`, `scipy`, `sklearn`, `networkx`, `shapely` in your code.
+
 The `Widget` class should have the following methods
 
 ## estimator_init(self)
