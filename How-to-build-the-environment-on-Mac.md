@@ -59,7 +59,8 @@ sudo make install
 ```sh
 brew install geos
 pip3 install shapely
-
+```
 #Networkx
 ```sh
 pip3 install networkx==1.9.1
+```
