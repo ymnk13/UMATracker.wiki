@@ -11,6 +11,26 @@ pip3 install llvmlite
 pip3 install numpy enum34 funcsigs scipy sklearn pandas
 pip3 install numba
 ```
+#VapourSynth
+```sh
+brew install automake libtool yasm libass ffms2
+
+git clone https://github.com/sekrit-twc/zimg.git
+cd zimg
+./autogen.sh
+./configure --enable-x86simd
+make
+sudo make install
+cd ../
+
+pip3 install cython
+git clone https://github.com/vapoursynth/vapoursynth.git
+./autogen.sh
+./configure
+make
+sudo make install
+python3 setup.py install
+```
 #OpenCV
 ```sh
 brew install tbb
@@ -35,28 +55,11 @@ make -j2
 sudo make install
 ```
 
-#VapourSynth
-```sh
-brew install automake libtool yasm libass ffms2
-
-git clone https://github.com/sekrit-twc/zimg.git
-cd zimg
-./autogen.sh
-./configure --enable-x86simd
-make
-sudo make install
-cd ../
-
-pip3 install cython
-git clone https://github.com/vapoursynth/vapoursynth.git
-./autogen.sh
-./configure
-make
-sudo make install
-python3 setup.py install
-```
-
 #Shapely
 ```sh
 brew install geos
 pip3 install shapely
+
+#Networkx
+```sh
+pip3 install networkx==1.9.1
