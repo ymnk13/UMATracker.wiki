@@ -25,6 +25,7 @@ cd ../
 
 pip3 install cython
 git clone https://github.com/vapoursynth/vapoursynth.git
+cd vapoursynth
 ./autogen.sh
 ./configure
 make
